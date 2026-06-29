@@ -47,6 +47,7 @@ weather-app/
 2. Open the project in VS Code.
 3. Launch `index.html` using Live Server.
 4. Enter a city name and click **Search**.
+   
 
 ## 🔮 Future Improvements
 
@@ -55,7 +56,9 @@ weather-app/
 * Dark Mode
 * Air Quality Index
 * Weather-based Dynamic Backgrounds
+## 📸 Application Preview
 
+![Weather App](Screenshot (6).png)
 ## 👩‍💻 Author
 
 Khushi Gupta
